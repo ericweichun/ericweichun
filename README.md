@@ -19,7 +19,7 @@ Top contributor after the maintainer. I corrected the core Codex accounting, so 
 I designed the method and how it is evaluated: only the first valid output is scored, a negative control checks that effects don't fire when they shouldn't, and a pixel-level tool restores the original subject after the image model redraws it.
 
 **[agentic-llm-wiki](https://github.com/ericweichun/agentic-llm-wiki)**: a template for a markdown knowledge base that agents maintain and people review.<br>
-I designed the operating model: sources are captured once, every query ends with a decision on what to write back, and lint catches broken links and stale claims.
+I designed the operating model: sources are captured once, every query ends with a decision on what to write back, and lint catches broken links and unconfirmed pages that have gone stale.
 
 ## How I work
 
